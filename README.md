@@ -23,7 +23,7 @@ See [Using the kit](#using-the-kit) and, before your first submodule bump, the
 repo, `vendor/serene-ui` elsewhere):
 
 ```bash
-git submodule add https://github.com/serenedb/serene-design.git packages/ui
+git submodule add https://github.com/serenedb/serenedb-design.git packages/ui
 ```
 
 **2. Depend on it.** In a workspaces repo, list the path in `workspaces` and use
