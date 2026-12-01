@@ -64,6 +64,7 @@ const SERVICE_CATALOG: PlatformService[] = [
     name: 'Search Benchmark Game',
     tagline: 'IResearch against Lucene and Tantivy on the Wikipedia query set',
     path: '/search-benchmark-game',
+    source: 'https://github.com/serenedb/search-benchmark-game',
     status: 'live',
   }),
   service({
@@ -71,6 +72,7 @@ const SERVICE_CATALOG: PlatformService[] = [
     name: 'SearchBench',
     tagline: 'Full-text search and analytics benchmark on 1B log lines',
     path: '/searchbench',
+    source: 'https://github.com/serenedb/searchbench',
     status: 'live',
   }),
   service({
@@ -88,6 +90,7 @@ const SERVICE_CATALOG: PlatformService[] = [
     name: 'Raytracer',
     tagline: 'One SQL query draws a 3D picture: SereneDB against ClickHouse',
     path: '/raytracer',
+    source: 'https://github.com/serenedb/raytracer-demo',
     status: 'live',
   }),
   service({
