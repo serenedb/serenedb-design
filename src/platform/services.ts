@@ -95,7 +95,7 @@ const SERVICE_CATALOG: PlatformService[] = [
     name: 'Why You Lost',
     tagline: 'Dota 2 post-match autopsy against current-patch cohorts',
     path: '/why-you-lost',
-    source: 'https://github.com/serenedb/serene-wyl',
+    source: 'https://github.com/serenedb/serenedb-wyl',
     status: 'live',
   }),
 ];
