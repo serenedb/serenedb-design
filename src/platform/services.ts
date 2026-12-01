@@ -24,7 +24,7 @@ export interface PlatformService {
 
 export const PLAYGROUND_ORIGIN = 'https://playground.serenedb.com';
 
-const PLAYGROUND_REPO = 'https://github.com/serenedb/serene-playground/tree/main/products';
+const PLAYGROUND_REPO = 'https://github.com/serenedb/serenedb-playground/tree/main/products';
 
 function service(
   s: Omit<PlatformService, 'url' | 'source'> & { url?: string; source?: string },
